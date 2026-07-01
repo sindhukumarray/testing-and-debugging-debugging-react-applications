@@ -1,0 +1,14 @@
+.container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+}
+
+.container h1{
+    color:white;
+    margin-bottom:30px;
+    font-size:40px;
+}
